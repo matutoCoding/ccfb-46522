@@ -16,3 +16,8 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+dist/
+dist-bench/
+scripts/shots/
+playwright-report/
+test-results/
