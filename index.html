@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>沙雕工坊 · 沙雕设计与风蚀推演系统</title>
+    <meta name="description" content="TypeScript + three.js 体素沙雕设计、分层堆塑工序、60 天风蚀推演、稳定性评估与施工交底导出" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f6fd0'/%3E%3Cpath d='M16 6l9 5v10l-9 5-9-5V11z' fill='%23e8c88a'/%3E%3Cpath d='M16 16l9-5M16 16v10M16 16L7 11' stroke='%2316233f' stroke-width='1.4' fill='none'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="boot-splash" style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#f3f5f9;font-family:'Segoe UI','Microsoft YaHei',sans-serif;color:#16233f;">
+        <div style="width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#2f7df6,#18a8d8);display:grid;place-items:center;box-shadow:0 10px 26px -10px rgba(24,168,216,.8);">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 12l9-5M12 12v10M12 12L3 7"/></svg>
+        </div>
+        <div style="font-size:15px;font-weight:800;letter-spacing:.04em;">沙雕工坊 · 风蚀推演系统</div>
+        <div style="width:180px;height:6px;border-radius:99px;background:#dce4f0;overflow:hidden;"><div style="width:45%;height:100%;border-radius:99px;background:linear-gradient(90deg,#2f7df6,#18a8d8);animation:boot-slide 1s ease-in-out infinite;"></div></div>
+        <div style="font-size:12px;color:#6b7891;">正在加载体素引擎与内置测试作品…</div>
+        <style>@keyframes boot-slide{0%{transform:translateX(-100%)}100%{transform:translateX(320%)}}</style>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

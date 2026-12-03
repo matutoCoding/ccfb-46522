@@ -13,6 +13,15 @@ credentials*.json
 .npmrc
 .pypirc
 node_modules/
+dist/
 __pycache__/
 .venv/
 venv/
+
+# 测试/构建临时产物
+scripts/.smoke.mjs
+scripts/.dda.mjs
+scripts/.erosion-check.js
+scripts/.vite-dev.log
+*.local
+.DS_Store
